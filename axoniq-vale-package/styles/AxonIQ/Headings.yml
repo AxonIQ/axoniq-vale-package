@@ -66,6 +66,7 @@ exceptions:
   - CLI
   - Command-Query Responsibility Separation
   - Cosmos
+  - db-scheduler
   - DCB
   - Dead-Letter Queues
   - Docker

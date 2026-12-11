@@ -6,6 +6,7 @@ BDD
 CQRS
 CRUD
 Datadog
+db-scheduler
 DCB
 DDD
 Dependabot
